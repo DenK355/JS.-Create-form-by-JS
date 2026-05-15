@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    width: 475px;
+    height: auto;
+    background-color: #3ea9f5;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+header {
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding-top: 15px;
+    width: 370px;
+    margin: 0 auto;
+}
+
+header > h1 {
+    margin-bottom: 10px;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    
+}
+
+.flex-container > input {
+    width: 205px;
+    padding: 20px 15px;
+    margin-bottom: 15px;
+    border-radius: 2.5px;
+    border: none;
+}
+
+.choice-block > div {
+    display: flex;
+    align-items: flex-start;                        
+    border: 2px solid #fff;       
+    color: #fff;
+    width: 442.5px;
+    padding: 10px;
+    margin: 0 auto 20px;
+    border-radius: 3px;
+}
+
+.choice-block input[type="radio"] {
+    margin-top: 4px;
+    margin-right: 10px;             
+}
+
+.choice-block .info {
+    display: flex;
+    flex-direction: column;  
+}
+
+.choice-block .info h2 {
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.choice-block .info p {
+    font-size: 13px;
+}
+
+.check-block {
+    text-align: center;
+    font-size: 14px;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.btn {
+    width: 425px;
+    margin: 0 auto;   
+}
+
+.btn > input{
+    background-color: #28d2d0;
+    color: #fff;
+    width: 425px;
+    text-align: center;
+    margin-bottom: 20px;
+    border: none;
+    height: 50px;
+    border-radius: 2.5px;
+}

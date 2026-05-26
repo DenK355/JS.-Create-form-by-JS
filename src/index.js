@@ -48,7 +48,7 @@ input3.type = 'text';
 input3.placeholder = 'Display Name';
 
 const input4 = document.createElement('input');
-input4.type = 'email';
+input4.type = 'text';
 input4.placeholder = 'Email Address';
 
 const input5 = document.createElement('input');
@@ -115,8 +115,29 @@ label1.textContent = 'Allow Squadhelp to sent marketing/promotional offers from 
 
 divCheckBlock.append(input9, label1)
 
-const input10 = document.createElement('input');
-input10.type = 'button';
-input10.value = 'Create account';
+const button = document.createElement('button');
+button.type = 'submit';
+button.textContent = 'Create account';
 
-divButton.append(input10);
+divButton.append(button);
+
+// JS. Email validation
+
+form.addEventListener('submit', (e) => {
+
+    e.preventDefault();
+
+    const reg = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!reg.test(input4.value)) {
+        
+        input4.value = '';
+        input4.placeholder = 'Wrong email!';
+
+        input4.style.border = '2px solid red';
+
+    } else {
+        form.submit();
+    }
+
+});

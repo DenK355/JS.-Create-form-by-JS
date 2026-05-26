@@ -83,7 +83,7 @@ header > h1 {
     margin: 0 auto;   
 }
 
-.btn > input{
+.btn > button{
     background-color: #28d2d0;
     color: #fff;
     width: 425px;

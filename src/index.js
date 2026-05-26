@@ -129,6 +129,8 @@ form.addEventListener('submit', (e) => {
 
     const reg = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+    const reg2 = / /;
+
     if (!reg.test(input4.value)) {
         
         input4.value = '';
@@ -136,7 +138,17 @@ form.addEventListener('submit', (e) => {
 
         input4.style.border = '2px solid red';
 
-    } else {
+    } 
+    
+    else if(input5.value !== input6.value){
+        
+        input6.value = '';
+        input6.placeholder = 'Doesnt match';
+
+        input6.style.border = '2px solid red';
+    }
+    
+    else {
         form.submit();
     }
 
